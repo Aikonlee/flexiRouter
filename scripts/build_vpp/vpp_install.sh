@@ -25,8 +25,8 @@ case $i in
     ;;
     *)
     # unknown option
-    INSTALL_ROOT=$(realpath $1)
-    shift   # skip argument name
+#    INSTALL_ROOT=$(realpath $1)
+#    shift   # skip argument name
     ;;
 esac
 done
