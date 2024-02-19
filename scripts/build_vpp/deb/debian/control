@@ -1,0 +1,9 @@
+Package: flexiwan-router-debug
+Architecture: amd64
+Description: flexiWAN developer package containing router debug binaries
+Source: flexiwan-router-debug
+Section: net
+Priority: extra
+Maintainer: FlexiWAN Developers <yourfriends@flexiwan.com>
+Build-Depends: debhelper (>= 10)
+Homepage: https://flexiwan.com
