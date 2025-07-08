@@ -1,6 +1,6 @@
 #!/bin/bash
 
-apt-get install -y python-cffi python-pycparser python-ply build-essential
+apt-get install -y python3-cffi python3-pycparser python3-ply build-essential
 
 cd vpp
 
